@@ -2,8 +2,8 @@
   background-color: #0000;
   border: none;
   box-sizing: border-box;
-  content: none;
   color: inherit;
+  content: none;
   font: inherit;
   margin: 0;
   padding: 0;
@@ -22,11 +22,11 @@
     'Segoe UI Variable',
     Roboto,
     sans-serif;
-  touch-action: manipulation;
-  -moz-osx-font-smoothing: grayscale;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   -webkit-tap-highlight-color: #0001;
   -webkit-text-size-adjust: 100%;
+  touch-action: manipulation;
 }
 
 :where(html, body) {
@@ -91,7 +91,8 @@
   outline: solid 2px #06cd;
 }
 
-.vh {
+.vh,
+.sr-only {
   border: none !important;
   display: block !important;
   height: 4px !important;

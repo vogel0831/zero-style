@@ -93,7 +93,8 @@
   outline: solid 2px #06cd;
 }
 
-.vh {
+.vh,
+.sr-only {
   border: none !important;
   display: block !important;
   height: 4px !important;
